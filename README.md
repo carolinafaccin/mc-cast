@@ -133,7 +133,6 @@ mc-cast/
 │   │                  # the author's brand repository, do not edit here
 │   └── cli.py
 ├── tests/             # synthetic-grid tests
-├── assets/fonts/      # Source Code Pro (SIL OFL)
 ├── docs/              # method notes
 ├── data/              # raw/ and processed/ rasters (git-ignored)
 └── outputs/           # metrics, tables, figures (rasters git-ignored)

@@ -215,3 +215,9 @@ outputs/*.tif
 
 # osmnx cache (no longer used)
 cache/
+
+# Font files stay installed on the system, never in the repository
+*.ttf
+*.otf
+*.woff
+*.woff2
