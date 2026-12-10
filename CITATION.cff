@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "MC-CAST: Markov Chains and Cellular Automata Simulation Tool"
+authors:
+  - family-names: Faccin
+    given-names: Carolina
+repository-code: "https://github.com/carolinafaccin/mc-cast"
+license: GPL-3.0
